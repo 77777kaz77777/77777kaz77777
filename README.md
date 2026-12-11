@@ -4,7 +4,7 @@
 
 > **About This Account:** This profile showcases my projects in IT infrastructure, system administration, and security automation. It serves as a central hub for my maintenance scripts, setup guides, and automated workflows built to keep systems reliable and easy to manage. I daily-drive Fedora COSMIC to stay hands-on with the Linux ecosystem.
 
-**Currently working with:** Podman Quadlets, Caddy reverse proxy, container management.
+**Currently working with:** Podman Quadlets, Caddy reverse proxy, container management, and adding a second node (HP ProDesk 705 G4 Mini) to the homelab.
 
 ---
 
@@ -13,8 +13,8 @@
 - **Infrastructure & CI/CD Automation:** Deploying servers and testing cross-distro scripts using Ansible, Python, Bash, and GitHub Actions.
 - **System Security & Hardening:** Locking down operating systems with SELinux, AppArmor, firewalld, and LUKS2/TPM2 encryption, with scheduled Lynis audits and rkhunter rootkit scans.
 - **Storage & Backups:** Managing BTRFS file systems, automated snapshot lifecycles (`snapper`/`btrbk`), encrypted restic backups managed with Backrest, and bare-metal disaster recovery plans.
-- **Containers & Virtualization:** Running self-hosted services on a headless Rocky Linux server as rootless Podman Quadlets managed by systemd and administered through Cockpit, with extensive hands-on experience building virtualized environments in Proxmox VE, KVM/QEMU, Docker, and LXC.
-- **Networking & Monitoring:** Setting up encrypted mesh VPNs with Tailscale and WireGuard, internal DNS with CoreDNS, HTTPS reverse proxying with Caddy, OpenWrt routers with AdGuard Home, and health checks with ntfy push alerts and Zabbix.
+- **Containers & Virtualization:** Running self-hosted services on a headless Rocky Linux 10 server as rootless Podman Quadlets managed by systemd and administered through Cockpit, with extensive hands-on experience building virtualized environments in Proxmox VE, KVM/QEMU, Docker, and LXC.
+- **Networking & Monitoring:** Setting up encrypted mesh VPNs with Tailscale and WireGuard, internal DNS with CoreDNS, HTTPS reverse proxying with Caddy, OpenWrt routers with AdGuard Home, and health checks with ntfy push alerts.
 
 ---
 
@@ -25,8 +25,8 @@
 [![Source Code](https://img.shields.io/badge/Code-GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/77777kaz77777/linux-environment-automation)
 
 *Cross-distro workstation automation, security hardening, and environment setup.*
-- **System Maintenance:** Automated patching and setup routines for Fedora, Arch Linux, Rocky Linux, Debian, and Ubuntu.
-- **Security & Hardening:** Scripted ClamAV antivirus scans, `sysctl` kernel/network tweaks, and OS security policies tested via GitHub Actions.
+- **System Maintenance:** Automated patching and setup routines for Fedora, Arch Linux, CachyOS, Rocky Linux, Ubuntu, and Linux Mint.
+- **Security & Hardening:** Per-distro hardening scripts (Fedora, CachyOS, Mint), scheduled ClamAV scans via systemd timers, `sysctl` kernel/network tweaks, and multi-distro execution tests in GitHub Actions.
 - **Workspace Provisioning:** Version-controlled dotfiles, custom Bash aliases, and terminal configs for fast, consistent deployment.
 
 #### 2. [sysadmin-automation-scripts](https://github.com/77777kaz77777/sysadmin-automation-scripts)
@@ -36,6 +36,7 @@
 - **Proxmox Orchestration:** Ansible playbooks for spinning up and tearing down virtual machines and LXC containers from templates.
 - **Identity & Access Control:** Python and Bash utilities to automate user permissions and role assignments cleanly.
 - **Account Bootstrapping:** Zero-touch scripts for local user account creation across Linux and Windows systems.
+- **Cluster & Network Setup:** Scripts for joining a secondary Proxmox node and configuring a Linux router.
 
 #### 3. [documentation-and-cheat-sheets](https://77777kaz77777.github.io/documentation-and-cheat-sheets/)
 [![Live Docs](https://img.shields.io/badge/Docs-GitHub_Pages-0078D6?style=for-the-badge&logo=githubpages&logoColor=white)](https://77777kaz77777.github.io/documentation-and-cheat-sheets/)
@@ -43,8 +44,10 @@
 
 *Step-by-step technical guides, operational runbooks, and recovery checklists.*
 - **Disaster Recovery:** Practical guides on BTRFS snapshot recovery, bootloader repair, and bare-metal restores.
-- **Container & VM Operations:** Runbooks for running isolated workloads via KVM/QEMU, rootless Podman, Docker, and LXC.
-- **Networking & Security:** Reference guides for deploying mesh VPNs (Tailscale, WireGuard), DNS sinkholing, and firewall rules.
+- **Container & VM Operations:** Runbooks for running isolated workloads via KVM/QEMU, rootless Podman and Quadlets, Docker, LXC, and Proxmox.
+- **Homelab Services:** Cheat sheets for Caddy, CoreDNS, AdGuard Home, ntfy, and restic/Backrest backups.
+- **Networking & Security:** Reference guides for deploying mesh VPNs (Tailscale, WireGuard), DNS sinkholing, firewall rules, SSH hardening, and TPM2/LUKS auto-unlock.
+- **Cross-Platform:** Command references for macOS, Windows (PowerShell, Sysinternals, winget), and every major Linux package manager.
 
 ---
 
@@ -74,9 +77,11 @@
 ![Rocky Linux](https://img.shields.io/badge/Rocky_Linux-10B981?style=for-the-badge&logo=rockylinux&logoColor=white)
 ![CentOS](https://img.shields.io/badge/CentOS-262577?style=for-the-badge&logo=centos&logoColor=white)
 ![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white)
+![CachyOS](https://img.shields.io/badge/CachyOS-00AA88?style=for-the-badge)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 ![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
-![KDE Plasma](https://img.shields.io/badge/KDE_Plasma-1D99F3?style=for-the-badge&logo=kde&logoColor=white)
+![Linux Mint](https://img.shields.io/badge/Linux_Mint-87CF3E?style=for-the-badge&logo=linuxmint&logoColor=white)
+![COSMIC](https://img.shields.io/badge/COSMIC-6ACAD8?style=for-the-badge)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge)
 ![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
 ![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white)
@@ -90,7 +95,6 @@
 ![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=for-the-badge&logo=caddy&logoColor=white)
 ![CoreDNS](https://img.shields.io/badge/CoreDNS-0086FF?style=for-the-badge)
 ![firewalld](https://img.shields.io/badge/firewalld-EE0000?style=for-the-badge)
-![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge)
 ![BTRFS](https://img.shields.io/badge/BTRFS-005092?style=for-the-badge&logo=linux&logoColor=white)
 ![NFS](https://img.shields.io/badge/NFS-EA4335?style=for-the-badge&logo=linux&logoColor=white)
 ![Samba](https://img.shields.io/badge/Samba-C20000?style=for-the-badge&logo=samba&logoColor=white)
