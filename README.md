@@ -4,7 +4,7 @@
 
 > **About This Account:** This profile showcases my projects in IT infrastructure, system administration, and security automation. It serves as a central hub for my maintenance scripts, setup guides, and automated workflows built to keep systems reliable and easy to manage. I daily-drive Fedora COSMIC to stay hands-on with the Linux ecosystem.
 
-**Currently working with:** Podman Quadlets, Caddy reverse proxy, container management, and adding a second node (HP ProDesk 705 G4 Mini) to the homelab.
+**Currently working with:** Podman Quadlets, Caddy reverse proxy, container management.
 
 ---
 
