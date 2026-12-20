@@ -131,22 +131,17 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/77777kaz77777/77777kaz77777/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/77777kaz77777/77777kaz77777/output/github-snake.svg" />
-  <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/77777kaz77777/77777kaz77777/output/github-snake-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=77777kaz77777&show_icons=true&hide_rank=true&include_all_commits=true&card_width=420&border_radius=8&bg_color=0d1117&title_color=e6edf3&text_color=9198a1&icon_color=4493f8&border_color=30363d" />
+  <img src="https://github-readme-stats.shion.dev/api?username=77777kaz77777&show_icons=true&hide_rank=true&include_all_commits=true&card_width=420&border_radius=8&bg_color=ffffff&title_color=1f2328&text_color=59636e&icon_color=0969da&border_color=d1d9e0" alt="GitHub stats" height="165" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=77777kaz77777&layout=compact&langs_count=8&card_width=420&border_radius=8&bg_color=0d1117&title_color=e6edf3&text_color=9198a1&icon_color=4493f8&border_color=30363d" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=77777kaz77777&layout=compact&langs_count=8&card_width=420&border_radius=8&bg_color=ffffff&title_color=1f2328&text_color=59636e&icon_color=0969da&border_color=d1d9e0" alt="Most used languages" height="165" />
 </picture>
 
-<br /><br />
-
-<img src="https://github-readme-stats.shion.dev/api?username=77777kaz77777&show_icons=true&include_all_commits=true&count_private=false&rank_icon=github&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&ring_color=58a6ff&border_color=30363d&border_radius=12" alt="GitHub Stats" height="175" />
-<img src="https://streak-stats.demolab.com/?user=77777kaz77777&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E&border_radius=12" alt="Contribution Streak" height="175" />
-
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=77777kaz77777&layout=compact&langs_count=8&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&border_color=30363d&border_radius=12" alt="Top Languages" height="175" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=77777kaz77777&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=ffffff&area=true&area_color=58a6ff&title_color=58a6ff&hide_border=false&border_color=30363d&radius=12&custom_title=Contributions%20over%20the%20last%2031%20days" alt="Contribution Activity Graph" width="100%" />
-
-<br /><br />
-
-<img src="https://komarev.com/ghpvc/?username=77777kaz77777&icon=0&color=0078D6&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=77777kaz77777&area=true&hide_border=false&radius=8&custom_title=Contributions%20(last%2031%20days)&bg_color=0d1117&color=9198a1&title_color=e6edf3&line=4493f8&point=4493f8&area_color=4493f8&border_color=30363d" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=77777kaz77777&area=true&hide_border=false&radius=8&custom_title=Contributions%20(last%2031%20days)&bg_color=ffffff&color=59636e&title_color=1f2328&line=0969da&point=0969da&area_color=0969da&border_color=d1d9e0" alt="Contribution activity over the last 31 days" width="100%" />
+</picture>
 
 </div>
