@@ -129,12 +129,24 @@
 ### GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=77777kaz77777&theme=dark&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub Stats" height="170" />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=77777kaz77777&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" height="170" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/77777kaz77777/77777kaz77777/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/77777kaz77777/77777kaz77777/output/github-snake.svg" />
+  <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/77777kaz77777/77777kaz77777/output/github-snake-dark.svg" width="100%" />
+</picture>
+
+<br /><br />
+
+<img src="https://github-readme-stats.shion.dev/api?username=77777kaz77777&show_icons=true&include_all_commits=true&count_private=false&rank_icon=github&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&ring_color=58a6ff&border_color=30363d&border_radius=12" alt="GitHub Stats" height="175" />
+<img src="https://streak-stats.demolab.com/?user=77777kaz77777&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E&border_radius=12" alt="Contribution Streak" height="175" />
+
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=77777kaz77777&layout=compact&langs_count=8&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&border_color=30363d&border_radius=12" alt="Top Languages" height="175" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=77777kaz77777&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=ffffff&area=true&area_color=58a6ff&title_color=58a6ff&hide_border=false&border_color=30363d&radius=12&custom_title=Contributions%20over%20the%20last%2031%20days" alt="Contribution Activity Graph" width="100%" />
+
+<br /><br />
+
+<img src="https://komarev.com/ghpvc/?username=77777kaz77777&icon=0&color=0078D6&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+
 </div>
-
-<br />
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=77777kaz77777&icon=0&color=0078D6&style=for-the-badge" alt="Profile Views" />
-</p>
