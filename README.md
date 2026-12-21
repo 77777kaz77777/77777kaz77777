@@ -131,17 +131,12 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=77777kaz77777&show_icons=true&hide_rank=true&include_all_commits=true&card_width=420&border_radius=8&bg_color=0d1117&title_color=e6edf3&text_color=9198a1&icon_color=4493f8&border_color=30363d" />
-  <img src="https://github-readme-stats.shion.dev/api?username=77777kaz77777&show_icons=true&hide_rank=true&include_all_commits=true&card_width=420&border_radius=8&bg_color=ffffff&title_color=1f2328&text_color=59636e&icon_color=0969da&border_color=d1d9e0" alt="GitHub stats" height="165" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/77777kaz77777/77777kaz77777/output/stats-dark.svg" />
+  <img src="https://raw.githubusercontent.com/77777kaz77777/77777kaz77777/output/stats-light.svg" alt="GitHub overview: contributions, commits, pull requests, issues, repositories and stars" width="420" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=77777kaz77777&layout=compact&langs_count=8&card_width=420&border_radius=8&bg_color=0d1117&title_color=e6edf3&text_color=9198a1&icon_color=4493f8&border_color=30363d" />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=77777kaz77777&layout=compact&langs_count=8&card_width=420&border_radius=8&bg_color=ffffff&title_color=1f2328&text_color=59636e&icon_color=0969da&border_color=d1d9e0" alt="Most used languages" height="165" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=77777kaz77777&area=true&hide_border=false&radius=8&custom_title=Contributions%20(last%2031%20days)&bg_color=0d1117&color=9198a1&title_color=e6edf3&line=4493f8&point=4493f8&area_color=4493f8&border_color=30363d" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=77777kaz77777&area=true&hide_border=false&radius=8&custom_title=Contributions%20(last%2031%20days)&bg_color=ffffff&color=59636e&title_color=1f2328&line=0969da&point=0969da&area_color=0969da&border_color=d1d9e0" alt="Contribution activity over the last 31 days" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/77777kaz77777/77777kaz77777/output/languages-dark.svg" />
+  <img src="https://raw.githubusercontent.com/77777kaz77777/77777kaz77777/output/languages-light.svg" alt="Most used languages across my public repositories" width="420" />
 </picture>
 
 </div>
