@@ -37,7 +37,7 @@ query($login: String!) {
 
 THEMES = {
     "light": {"bg": "#ffffff", "border": "#d1d9e0", "title": "#1f2328", "text": "#59636e", "value": "#1f2328", "icon": "#0969da", "track": "#eff2f5"},
-    "dark": {"bg": "#0d1117", "border": "#3d444d", "title": "#f0f6fc", "text": "#9198a1", "value": "#f0f6fc", "icon": "#4493f8", "track": "#151b23"},
+    "dark": {"bg": "#0d1117", "border": "#3d444d", "title": "#f0f6fc", "text": "#9198a1", "value": "#f0f6fc", "icon": "#4493f8", "track": "#212830"},
 }
 
 # 16x16 Octicons paths (MIT licensed, github.com/primer/octicons)
@@ -103,6 +103,17 @@ def stats_card(u: dict, t: dict) -> str:
     return frame(t, "GitHub Overview", "".join(out))
 
 
+def readable(color: str, t: dict) -> str:
+    """Lighten very dark language colours on the dark card so they stay visible."""
+    if t["bg"] != "#0d1117":
+        return color
+    r, g, b = (int(color[i:i + 2], 16) for i in (1, 3, 5))
+    if 0.2126 * r + 0.7152 * g + 0.0722 * b > 60:
+        return color
+    mix = lambda c: round(c + (255 - c) * 0.45)
+    return f"#{mix(r):02x}{mix(g):02x}{mix(b):02x}"
+
+
 def langs_card(u: dict, t: dict) -> str:
     totals: dict = {}
     for repo in u["repositories"]["nodes"]:
@@ -111,28 +122,23 @@ def langs_card(u: dict, t: dict) -> str:
             prev = totals.get(name, (0, e["node"]["color"] or "#8b949e"))
             totals[name] = (prev[0] + e["size"], prev[1])
     ranked = sorted(totals.items(), key=lambda kv: kv[1][0], reverse=True)
-    top = ranked[:6]
-    if len(ranked) > 6:
-        top.append(("Other", (sum(v[0] for _, v in ranked[6:]), "#8b949e")))
-    total = sum(v[0] for _, v in top) or 1
-    bar_w = W - 48
-    x = 24.0
-    segs = [f'<clipPath id="bar"><rect x="24" y="54" width="{bar_w}" height="8" rx="4"/></clipPath>'
-            f'<rect x="24" y="54" width="{bar_w}" height="8" rx="4" fill="{t["track"]}"/><g clip-path="url(#bar)">']
-    for name, (size, color) in top:
-        w = size / total * bar_w
-        segs.append(f'<rect x="{x:.2f}" y="54" width="{w+0.5:.2f}" height="8" fill="{color}"/>')
-        x += w
-    segs.append("</g>")
+    top = ranked[:5]
+    if len(ranked) > 5:
+        top[-1] = ("Other", (sum(v[0] for _, v in ranked[4:]), "#8b949e"))
+    total = sum(v[0] for _, v in ranked) or 1
+    x0, x1 = 130, W - 78
+    rows = []
     for i, (name, (size, color)) in enumerate(top):
-        col, row = i % 2, i // 2
-        cx, cy = 24 + col * 190, 92 + row * 26
-        segs.append(
-            f'<circle cx="{cx+5}" cy="{cy-4}" r="5" fill="{color}"/>'
-            f'<text x="{cx+18}" y="{cy}" font-size="13" fill="{t["value"]}">{escape(name)}'
-            f'<tspan fill="{t["text"]}" dx="6">{size/total*100:.1f}%</tspan></text>'
+        y = 64 + i * 26
+        pct = size / total
+        c = readable(color, t)
+        rows.append(
+            f'<text x="24" y="{y}" font-size="13" fill="{t["value"]}">{escape(name)}</text>'
+            f'<rect x="{x0}" y="{y-8}" width="{x1-x0}" height="8" rx="4" fill="{t["track"]}"/>'
+            f'<rect x="{x0}" y="{y-8}" width="{max(pct*(x1-x0), 8):.1f}" height="8" rx="4" fill="{c}"/>'
+            f'<text x="{W-24}" y="{y}" font-size="13" text-anchor="end" fill="{t["text"]}">{pct*100:.1f}%</text>'
         )
-    return frame(t, "Most Used Languages", "".join(segs))
+    return frame(t, "Most Used Languages", "".join(rows))
 
 
 def main() -> None:
