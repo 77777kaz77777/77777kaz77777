@@ -31,7 +31,7 @@ I build and run Linux servers, automate them with Ansible, Bash and GitHub Actio
 [![Source Code](https://img.shields.io/badge/Code-GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/77777kaz77777/sysadmin-automation-scripts)
 
 *Practical scripts and playbooks for server setup, container management, and access control.*
-- **Proxmox Orchestration:** Ansible playbooks for spinning up and tearing down virtual machines and LXC containers from templates.
+- **Proxmox Orchestration:** Ansible playbooks for spinning up and tearing down virtual machines from templates.
 - **Identity & Access Control:** Python and Bash utilities to automate user permissions and role assignments cleanly.
 - **Account Bootstrapping:** Zero-touch scripts for local user account creation across Linux and Windows systems.
 - **Cluster & Network Setup:** Scripts for joining a secondary Proxmox node and configuring a Linux router.
